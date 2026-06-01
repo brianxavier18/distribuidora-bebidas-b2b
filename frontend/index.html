@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Meta tags SEO -->
+    <title>B2B Drinks | Distribuidora de Bebidas Exclusiva para Bares e Restaurantes</title>
+    <meta name="description" content="Abasteça seu bar, restaurante ou comércio com a B2B Drinks. Distribuição exclusiva de bebidas por volume com preços especiais, entrega rápida e cadastro facilitado por CNPJ.">
+    <meta name="keywords" content="distribuidora de bebidas, b2b bebidas, atacado bebidas, distribuidora bares, brasilapi cnpj">
+    <meta name="author" content="B2B Drinks">
+
+    <!-- Fontes e Estilos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">B2B DRINKS</div>
+        <nav aria-label="Navegação Principal">
+            <a href="#home">Home</a>
+            <a href="#cadastro" class="btn-primary">Seja um Parceiro</a>
+            <a href="#login">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>ABASTEÇA SEU NEGÓCIO COM OS MELHORES PREÇOS</h1>
+                <p>Distribuição exclusiva para bares e restaurantes. Preços por volume e entrega rápida.</p>
+                <a href="#cadastro" class="btn-primary large">Cadastrar meu CNPJ</a>
+            </div>
+        </section>
+
+        <section id="cadastro" class="cadastro-section">
+            <div class="form-container">
+                <h2>CADASTRO DE PARCEIRO</h2>
+                <p class="form-subtitle">Digite seu CNPJ para preenchimento automático via BrasilAPI.</p>
+                
+                <form id="partnerForm">
+                    <div class="input-group">
+                        <label for="cnpj">CNPJ</label>
+                        <input type="text" id="cnpj" maxlength="18" placeholder="00.000.000/0000-00" required aria-required="true">
+                        <div id="spinner" class="spinner hidden" aria-label="Carregando dados do CNPJ..."></div>
+                    </div>
+
+                    <div id="auto-fields" class="hidden">
+                        <div class="input-group">
+                            <label for="razao_social">Razão Social</label>
+                            <input type="text" id="razao_social" readonly>
+                        </div>
+                        <div class="input-group">
+                            <label for="nome_fantasia">Nome Fantasia</label>
+                            <input type="text" id="nome_fantasia" readonly>
+                        </div>
+                        <div class="input-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" required aria-required="true" placeholder="exemplo@empresa.com">
+                        </div>
+                        <div class="input-group">
+                            <label for="telefone">Telefone</label>
+                            <input type="text" id="telefone" placeholder="(00) 00000-0000">
+                        </div>
+                        
+                        <button type="submit" id="btn-confirmar" class="btn-primary">Confirmar Dados e Criar Conta</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 B2B Drinks Distribuidora. Todos os direitos reservados. Proibido o cadastro de menores de 18 anos.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

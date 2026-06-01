@@ -1,0 +1,23 @@
+# === WEB ESTATICO (HTML/CSS/JS) ===
+# Cloudflare Workers
+.wrangler/
+
+# Dependencias (caso use Tailwind ou ferramentas de build)
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporarios
+*.zip
+*.tar.gz
+.git_commit_msg
+
+# Logs
+*.log
